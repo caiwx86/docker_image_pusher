@@ -49,7 +49,7 @@ difegue/lanraragi:latest
 kasmweb/nginx:1.25.3
 python:alpine3.19
 amilys/embyserver:latest
-amilys/embyserver:4.9.1.90
+amilys/embyserver_arm64v8
 gotson/komga
 linuxserver/jellyfin
 jxxghp/moviepilot:latest
